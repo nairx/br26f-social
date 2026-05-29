@@ -6,9 +6,9 @@ export default function Header() {
     <div className="header">
       <div>Social Media App</div>
       <div>
-        <li>Home</li>
-        <li>Albums</li>
-        <li>Todos</li>
+        <li><Link to="home">Home</Link></li>
+        <li><Link to="albums">Albums</Link></li>
+       <li><Link to="todos">Todos</Link></li>
         <li><Link to="logout">Logout</Link></li>
       </div>
     </div>
